@@ -1,0 +1,6 @@
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at top,#5a2a14 0,#1c0f09 55%,#0d0705 100%) fixed;color:#fbefd5;min-height:100vh}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.pop{animation:pop .35s ease both}
+@keyframes sun{50%{transform:translateY(-6px)}}
+.sun{animation:sun 4s ease-in-out infinite}
